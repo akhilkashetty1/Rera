@@ -41,8 +41,8 @@ export default function AboutSummary() {
                     >
                         {/* Image - Architectural Blueprint/Planning Context */}
                         <img
-                            src="https://images.pexels.com/photos/3806749/pexels-photo-3806749.jpeg"
-                            alt="Architectural Planning and RERA Compliance"
+                            src="/about-us-compliance-precision.png"
+                            alt="Legal real estate documents and architectural blueprints representing compliance and precision"
                             className="object-cover w-full h-full hover:scale-105 transition-transform duration-700"
                         />
 

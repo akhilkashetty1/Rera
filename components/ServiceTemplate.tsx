@@ -20,14 +20,14 @@ export default function ServiceTemplate({ data }: ServiceProps) {
     return (
         <main className="min-h-screen bg-white overflow-x-hidden">
             {/* Luxury Hero Section */}
-            <section className="relative h-[80vh] w-full overflow-hidden bg-emerald-950/20">
+            <section className="relative h-[80vh] w-full overflow-hidden bg-emerald-950">
                 <div className="absolute inset-0 z-0">
                     <img
                         src={data.heroImage}
                         alt={data.title}
-                        className="h-full w-full object-cover opacity-60 scale-105"
+                        className="h-full w-full object-cover opacity-50 scale-105"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-b from-emerald-950/40 via-transparent to-white" />
+                    <div className="absolute inset-0 bg-gradient-to-b from-emerald-950/80 via-emerald-950/40 to-emerald-950" />
                 </div>
 
                 <div className="relative z-10 container mx-auto px-6 h-full flex flex-col justify-center pt-20">
@@ -36,20 +36,20 @@ export default function ServiceTemplate({ data }: ServiceProps) {
                         <motion.div
                             initial={{ opacity: 0, x: -20 }}
                             animate={{ opacity: 1, x: 0 }}
-                            className="flex items-center gap-2 text-emerald-900 text-[10px] uppercase tracking-[0.3em] font-bold mb-6"
+                            className="flex items-center gap-2 text-[10px] uppercase tracking-[0.3em] font-bold mb-6"
                         >
-                            <span>Home</span>
-                            <ChevronRight size={10} />
-                            <span>RERA Services</span>
-                            <ChevronRight size={10} />
-                            <span className="text-emerald-950">{data.title}</span>
+                            <span className="text-gray-300">Home</span>
+                            <ChevronRight size={10} className="text-gray-400" />
+                            <span className="text-gray-300">RERA Services</span>
+                            <ChevronRight size={10} className="text-gray-400" />
+                            <span className="text-white">{data.title}</span>
                         </motion.div>
 
                         <motion.h1
                             initial={{ opacity: 0, y: 30 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.8 }}
-                            className="text-4xl md:text-7xl font-serif font-bold text-emerald-950 mb-8 leading-tight"
+                            className="text-4xl md:text-7xl font-serif font-bold text-white mb-8 leading-tight drop-shadow-lg"
                         >
                             {data.title}
                         </motion.h1>
@@ -58,7 +58,7 @@ export default function ServiceTemplate({ data }: ServiceProps) {
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ delay: 0.2, duration: 0.8 }}
-                            className="text-lg md:text-xl text-gray-800 max-w-2xl leading-relaxed mb-12 border-l-2 border-gold-400 pl-6 font-light italic"
+                            className="text-lg md:text-xl text-gray-200 max-w-2xl leading-relaxed mb-12 border-l-2 border-gold-400 pl-6 font-light italic"
                         >
                             "{data.subtitle}"
                         </motion.p>
@@ -68,12 +68,12 @@ export default function ServiceTemplate({ data }: ServiceProps) {
                             animate={{ opacity: 1 }}
                             transition={{ delay: 0.5 }}
                             onClick={() => window.scrollTo({ top: window.innerHeight * 0.8, behavior: 'smooth' })}
-                            className="group flex items-center gap-4 text-emerald-950"
+                            className="group flex items-center gap-4"
                         >
                             <div className="w-12 h-12 rounded-full border border-gold-400 flex items-center justify-center group-hover:bg-gold-400 transition-all duration-300">
                                 <ArrowDown className="text-gold-400 group-hover:text-emerald-950 transition-colors" size={20} />
                             </div>
-                            <span className="text-xs font-bold uppercase tracking-[0.2em] text-emerald-900">Explore More</span>
+                            <span className="text-xs font-bold uppercase tracking-[0.2em] text-white">Explore More</span>
                         </motion.button>
                     </div>
                 </div>

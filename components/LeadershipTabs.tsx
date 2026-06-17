@@ -118,7 +118,7 @@ export default function LeadershipTabs() {
                             </div>
 
                             <p className="text-gray-500 text-sm leading-relaxed max-w-xl">
-                                Strategically curating RERA solutions that bridge the gap between regulatory intent and developer execution. Her approach ensures that every project under Pooja Gowda M & Associates receives meticulous attention to detail and a commitment to absolute compliance.
+                                Strategically curating RERA solutions that bridge the gap between regulatory intent and developer execution. Her approach ensures that every project under Pooja Gowda & Associates receives meticulous attention to detail and a commitment to absolute compliance.
                             </p>
                         </motion.div>
                     </div>

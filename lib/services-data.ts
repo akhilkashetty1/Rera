@@ -3,7 +3,7 @@ export const SERVICES_DATA: Record<string, any> = {
         category: "rera",
         title: "Project Registration",
         subtitle: "RERA Registration is the foundational pillar of project legitimacy. We navigate the intricate legal landscape to secure your registration, enabling you to market and sell with absolute confidence and zero regulatory friction.",
-        heroImage: "https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg",
+        heroImage: "/project-registration-apartments-dark.png",
         knowMore: [
             { id: "01", title: "Strategic Disclosures", description: "Comprehensive public disclosure of all project fundamentals, from land title security and environmental clearances to the detailed track record of every key stakeholder involved." },
             { id: "02", title: "Continuous Compliance", description: "Beyond the initial filing, we manage the mandatory real-time updates of project milestones, ensuring the RERA portal accurately reflects your project's development and financial health." },

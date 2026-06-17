@@ -13,7 +13,7 @@ const NAV_LINKS = [
     { name: "ABOUT", href: "/about-us" },
     { name: "RERA SERVICES", href: "#", hasDropdown: true, category: "rera" as const },
     { name: "CONSULTING SERVICES", href: "#", hasDropdown: true, category: "consulting" as const },
-    { name: "PROJECTS", href: "/#projects" },
+    { name: "PROJECTS", href: "/projects" },
     { name: "CONTACT", href: "/contact-us" },
 ];
 
