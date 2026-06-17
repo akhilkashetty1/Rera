@@ -13,7 +13,7 @@ const TESTIMONIALS = [
         name: "Aakaarinfra Enterprises",
         title: "Managing Director",
         project: "Prema Enclave",
-        quote: "RERA Consultants by Pooja Gowda M & Associates streamlined our entire registration process. Getting Prema Enclave approved in just 10 days was beyond our collective expectations for such a complex filing.",
+        quote: "RERA Consultants by Pooja Gowda & Associates streamlined our entire registration process. Getting Prema Enclave approved in just 10 days was beyond our collective expectations for such a complex filing.",
         image: "https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg"
     },
     {

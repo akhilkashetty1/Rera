@@ -23,7 +23,7 @@ export default function AboutSummary() {
                         </h2>
                         <div className="w-20 h-1 bg-gold-400 my-6"></div>
                         <p className="text-gray-600 font-sans leading-relaxed text-lg">
-                            RERA Consultants by Pooja Gowda M & Associates is dedicated to empowering developers and agents through expert regulatory guidance. With over
+                            RERA Consultants by Pooja Gowda & Associates is dedicated to empowering developers and agents through expert regulatory guidance. With over
                             8 years of deep-rooted expertise, we specialize in navigating the complex RERA landscape to ensure your projects are registered, compliant, and market-ready.
                             Our mission is to provide surgical precision in compliance, protecting your investments and building institutional trust.
                         </p>

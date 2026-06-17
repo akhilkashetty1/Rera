@@ -18,8 +18,8 @@ const montserrat = Montserrat({
 export const metadata: Metadata = {
   metadataBase: new URL("https://rerabypooja.com"),
   title: {
-    default: "RERA Consultants by Pooja Gowda M | Leading Experts in Bangalore",
-    template: "%s | RERA Consultants by Pooja Gowda M"
+    default: "RERA Consultants by Pooja Gowda | Leading Experts in Bangalore",
+    template: "%s | RERA Consultants by Pooja Gowda"
   },
   description: "Premier Real Estate Consulting Services in Bangalore. Expert RERA registration, project compliance, and legal guidance for developers and agents in Karnataka.",
   keywords: [
@@ -27,13 +27,13 @@ export const metadata: Metadata = {
     "RERA Registration Karnataka",
     "Real Estate Consultant Bangalore",
     "RERA Project Registration Bangalore",
-    "Pooja Gowda M",
+    "Pooja Gowda",
     "RERA Compliance Audit",
     "RERA Agent Registration Bangalore",
     "RERA Legal Services"
   ],
-  authors: [{ name: "Pooja Gowda M" }],
-  creator: "Pooja Gowda M & Associates",
+  authors: [{ name: "Pooja Gowda" }],
+  creator: "Pooja Gowda & Associates",
   publisher: "RERA Consultants",
   formatDetection: {
     email: false,
@@ -48,21 +48,21 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: "https://rerabypooja.com",
-    siteName: "RERA Consultants by Pooja Gowda M",
-    title: "RERA Consultants by Pooja Gowda M | Bangalore's Leading RERA Experts",
+    siteName: "RERA Consultants by Pooja Gowda",
+    title: "RERA Consultants by Pooja Gowda | Bangalore's Leading RERA Experts",
     description: "Expert RERA registration and compliance services for developers and agents in Bangalore and Karnataka.",
     images: [
       {
         url: "/rera-logo.png",
         width: 1200,
         height: 630,
-        alt: "RERA Consultants by Pooja Gowda M",
+        alt: "RERA Consultants by Pooja Gowda",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "RERA Consultants by Pooja Gowda M",
+    title: "RERA Consultants by Pooja Gowda",
     description: "Leading RERA experts in Bangalore and Karnataka.",
     images: ["/rera-logo.png"],
   },

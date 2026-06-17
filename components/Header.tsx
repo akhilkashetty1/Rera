@@ -65,7 +65,7 @@ export default function Header() {
                                     RERA CONSULTANTS
                                 </span>
                                 <span className="text-[7px] md:text-[8px] text-white/80 font-sans font-light uppercase tracking-[0.25em] whitespace-nowrap">
-                                    By Pooja Gowda M & Associates
+                                    By Pooja Gowda & Associates
                                 </span>
                             </div>
                         </div>

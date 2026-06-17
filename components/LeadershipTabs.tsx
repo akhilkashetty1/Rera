@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { Quote, Trophy, Users, ShieldCheck } from "lucide-react";
 
 const LEADER = {
-    name: "Pooja Gowda M",
+    name: "Pooja Gowda",
     title: "Chairperson & Managing Director",
     bio: "A visionary leader who has quickly redefined the standard of RERA consulting in Bangalore through a unique 'Imagineering' philosophy. Her focus remains on delivering transparent, efficient, and luxury-grade compliance solutions for modern developers.",
     experience: "8+ Years",

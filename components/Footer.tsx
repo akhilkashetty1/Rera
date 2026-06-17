@@ -16,7 +16,7 @@ export default function Footer() {
                             </div>
                         </div>
                         <p className="text-gray-400 text-sm leading-relaxed">
-                            By Pooja Gowda M & Associates. <br />
+                            By Pooja Gowda & Associates. <br />
                             Redefining luxury real estate with integrity, transparency, and excellence.
                         </p>
                         <div className="flex gap-4">

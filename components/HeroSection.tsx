@@ -79,7 +79,7 @@ export default function HeroSection() {
                         RERA CONSULTANTS
                     </h1>
                     <p className="text-lg md:text-xl font-sans font-light tracking-widest text-gold-100 uppercase">
-                        By Pooja Gowda M & Associates
+                        By Pooja Gowda & Associates
                     </p>
                     <div className="flex items-center gap-4 mt-8">
                         <div className="w-12 h-[2px] bg-gold-400" />

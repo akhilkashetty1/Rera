@@ -33,7 +33,7 @@ export async function POST(request: Request) {
             body: JSON.stringify({
                 sender: { name: senderName, email: senderEmail },
                 to: [{ email: adminEmail, name: 'Admin' }],
-                cc: [{ email: adminCc, name: 'Pooja Gowda M' }],
+                cc: [{ email: adminCc, name: 'Pooja Gowda' }],
                 subject: `New Inquiry from ${name} [${source || 'Website'}]`,
                 htmlContent: `
                     <div style="font-family: sans-serif; line-height: 1.6; color: #333; max-width: 600px; border: 1px solid #eee; padding: 20px;">

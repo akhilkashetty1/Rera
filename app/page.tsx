@@ -9,13 +9,13 @@ import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: "Top RERA Consultants in Bangalore | Expert Registration & Compliance",
-  description: "Get your real estate projects RERA-registered with zero friction. Pooja Gowda M & Associates provides expert RERA consultancy, audits, and legal services in Bangalore and Karnataka.",
+  description: "Get your real estate projects RERA-registered with zero friction. Pooja Gowda & Associates provides expert RERA consultancy, audits, and legal services in Bangalore and Karnataka.",
 };
 export default function Home() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "name": "RERA Consultants by Pooja Gowda M",
+    "name": "RERA Consultants by Pooja Gowda",
     "image": "https://rerabypooja.com/rera-logo.png",
     "@id": "https://rerabypooja.com",
     "url": "https://rerabypooja.com",

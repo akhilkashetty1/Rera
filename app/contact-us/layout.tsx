@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-    title: "Contact RERA Experts in Bangalore | Pooja Gowda M & Associates",
+    title: "Contact RERA Experts in Bangalore | Pooja Gowda & Associates",
     description: "Connect with Bangalore's leading RERA consultants for expert project registration, agent licensing, and compliance audits. Located in Jayanagar, Bangalore.",
 };
 

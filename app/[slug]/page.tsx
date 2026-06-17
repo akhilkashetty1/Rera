@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
     return {
         title: `${data.title} | RERA Certification Bangalore`,
-        description: data.subtitle || `Expert ${data.title} services for real estate developers and agents in Bangalore. Ensure compliance with Pooja Gowda M & Associates.`,
+        description: data.subtitle || `Expert ${data.title} services for real estate developers and agents in Bangalore. Ensure compliance with Pooja Gowda & Associates.`,
         openGraph: {
             title: `${data.title} - RERA Consultants Bangalore`,
             description: data.subtitle,
