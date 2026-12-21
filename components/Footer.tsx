@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Facebook, Instagram, MapPin, Phone, Mail } from "lucide-react";
+import { PROJECTS } from "@/lib/projects-data";
 
 export default function Footer() {
     return (
@@ -30,8 +31,8 @@ export default function Footer() {
                         <h3 className="text-gold-400 font-sans uppercase tracking-widest text-sm font-bold mb-6">Quick Links</h3>
                         <ul className="space-y-4 text-sm text-gray-300">
                             <li><a href="/" className="hover:text-gold-400 transition-colors">Home</a></li>
-                            <li><a href="/#projects" className="hover:text-gold-400 transition-colors">Residential Projects</a></li>
-                            <li><a href="/#projects" className="hover:text-gold-400 transition-colors">Commercial</a></li>
+                            <li><a href="/projects?q=Residential" className="hover:text-gold-400 transition-colors">Residential Projects</a></li>
+                            <li><a href="/projects?q=Commercial" className="hover:text-gold-400 transition-colors">Commercial</a></li>
                             <li><a href="/about-us" className="hover:text-gold-400 transition-colors">About Us</a></li>
                             <li><a href="/contact-us" className="hover:text-gold-400 transition-colors">Contact</a></li>
                         </ul>
@@ -41,11 +42,13 @@ export default function Footer() {
                     <div>
                         <h3 className="text-gold-400 font-sans uppercase tracking-widest text-sm font-bold mb-6">Recent Projects</h3>
                         <ul className="space-y-4 text-sm text-gray-300">
-                            <li><Link href="/#projects" className="hover:text-gold-400 transition-colors">Prema Enclave</Link></li>
-                            <li><Link href="/#projects" className="hover:text-gold-400 transition-colors">Ventara Residences</Link></li>
-                            <li><Link href="/#projects" className="hover:text-gold-400 transition-colors">NVG Rakshak</Link></li>
-                            <li><Link href="/#projects" className="hover:text-gold-400 transition-colors">Reflections 66</Link></li>
-                            <li><Link href="/#projects" className="hover:text-gold-400 transition-colors">Jeya Green Horizon</Link></li>
+                            {PROJECTS.slice(0, 5).map(project => (
+                                <li key={project.id}>
+                                    <Link href={`/projects?q=${encodeURIComponent(project.title)}`} className="hover:text-gold-400 transition-colors">
+                                        {project.title}
+                                    </Link>
+                                </li>
+                            ))}
                         </ul>
                     </div>
 
