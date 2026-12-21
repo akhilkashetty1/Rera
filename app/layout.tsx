@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Playfair_Display, Montserrat } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
@@ -94,6 +95,16 @@ export default function RootLayout({
           {children}
           <FloatingContact />
         </ModalProvider>
+        {/* Datsnip analytics tracker. Site ID: sf_1e65bfd1cf1d88bd */}
+        <Script id="datsnip-tracker" strategy="afterInteractive">
+          {`(function(w,d,k){
+  w._sf={siteId:k,ingestUrl:'https://api.datsnip.com'};
+  var s=d.createElement('script');
+  s.async=1;
+  s.src='https://api.datsnip.com/sdk/tracker.js';
+  d.head.appendChild(s);
+})(window,document,'sf_1e65bfd1cf1d88bd');`}
+        </Script>
       </body>
     </html>
   );
