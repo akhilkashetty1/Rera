@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect, Suspense } from "react";
+import { useSearchParams } from "next/navigation";
 import { PROJECTS } from "@/lib/projects-data";
 import { ArrowRight, MapPin, LayoutGrid, List, Search } from "lucide-react";
 import { motion } from "framer-motion";
@@ -8,12 +9,18 @@ import PDFViewerModal from "@/components/PDFViewerModal";
 import Footer from "@/components/Footer";
 import FloatingContact from "@/components/FloatingContact";
 
-export default function ProjectsPage() {
+function ProjectsContent() {
     const [viewMode, setViewMode] = useState<"grid" | "list">("grid");
     const [selectedPdf, setSelectedPdf] = useState<string | null>(null);
     const [selectedTitle, setSelectedTitle] = useState<string | null>(null);
     const [isModalOpen, setIsModalOpen] = useState(false);
     const [searchQuery, setSearchQuery] = useState("");
+    const searchParams = useSearchParams();
+
+    useEffect(() => {
+        const q = searchParams.get('q');
+        setSearchQuery(q || "");
+    }, [searchParams]);
 
     const filteredProjects = PROJECTS.filter(p => {
         const query = searchQuery.toLowerCase();
@@ -176,5 +183,13 @@ export default function ProjectsPage() {
             <Footer />
             <FloatingContact />
         </main>
+    );
+}
+
+export default function ProjectsPage() {
+    return (
+        <Suspense fallback={<div className="min-h-screen bg-emerald-950"></div>}>
+            <ProjectsContent />
+        </Suspense>
     );
 }
